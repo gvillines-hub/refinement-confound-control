@@ -1,0 +1,37 @@
+# Hidden-state trajectory tensors and analysis outputs are NOT shipped.
+# They are multi-GB and regenerable from the run scripts.
+data/
+results/
+
+# Exploratory / superseded scripts kept local, not part of the release
+notebooks/analyze_all_tasks.py
+notebooks/analyze_gsm8k_continuous.py
+notebooks/analyze_gsm8k_pooled.py
+notebooks/analyze_gsm8k_results.py
+notebooks/analyze_within_pass.py
+notebooks/probe_analysis.py
+notebooks/sharpen_finding.py
+notebooks/run_gsm8k_experiment.py
+notebooks/run_truthfulqa_hard.py
+notebooks/run_truthfulqa_mc_hard.py
+notebooks/test_multistep_capture.py
+notebooks/test_qwen_capture.py
+notebooks/week1_probe_plan.md
+notebooks/refinement_confound_control.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Environment / editor
+.venv/
+venv/
+.env
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+.DS_Store
